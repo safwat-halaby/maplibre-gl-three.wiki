@@ -1,1 +1,1 @@
-Docs page is at https://maplibre-gl-three.readthedocs.io/
+Docs website is at https://maplibre-gl-three.readthedocs.io/
