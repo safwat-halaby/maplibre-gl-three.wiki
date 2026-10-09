@@ -1,1 +1,1 @@
-Welcome to the maplibre-gl-three wiki!
+Docs page is at https://maplibre-gl-three.readthedocs.io/
